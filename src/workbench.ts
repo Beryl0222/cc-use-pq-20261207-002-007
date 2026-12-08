@@ -9,6 +9,7 @@ import {trace,compareEvidence} from './review/trace.js';
 import {calendar} from './analysis/calendar.js';
 import {inspectExtraction} from './extract/diagnostic.js';
 import {editionChanges} from './review/edition.js';
+import {relocate as relocateReport,correspondLedger,carryOutcome} from './review/reexport.js';
 import {score} from './quality/score.js';
 import {array,key,numeric,props,string} from './core/value.js';
 
@@ -24,6 +25,13 @@ export const actions={
   calendar:{files:['快照','观察期'],apply:([input,query]:unknown[])=>calendar(readSnapshot(input),query)},
   diagnose:{files:['快照','来源条款'],apply:([input,query]:unknown[])=>inspectExtraction(readSnapshot(input).corpus,query)},
   edition:{files:['原快照','新快照'],apply:([left,right]:unknown[])=>editionChanges(readSnapshot(left),readSnapshot(right))},
+  reexport:{files:['旧快照','来件'],apply:([old,pkg]:unknown[])=>relocateReport(readSnapshot(old),pkg)},
+  're-export':{files:['旧快照','来件'],apply:([old,pkg]:unknown[])=>relocateReport(readSnapshot(old),pkg)},
+  relocate:{files:['旧快照','来件'],apply:([old,pkg]:unknown[])=>relocateReport(readSnapshot(old),pkg)},
+  correspond:{files:['旧快照','来件','对应记录'],apply:([old,pkg,record]:unknown[])=>correspondLedger(readSnapshot(old),pkg,record)},
+  correspondence:{files:['旧快照','来件','对应记录'],apply:([old,pkg,record]:unknown[])=>correspondLedger(readSnapshot(old),pkg,record)},
+  carry:{files:['旧快照','来件','对应台账'],apply:([old,pkg,ledger]:unknown[])=>carryOutcome(readSnapshot(old),pkg,ledger)},
+  'receive-reexport':{files:['旧快照','来件','对应台账'],apply:([old,pkg,ledger]:unknown[])=>carryOutcome(readSnapshot(old),pkg,ledger)},
   search:{files:['快照','搜索条件'],apply:([input,query]:unknown[])=>search(readSnapshot(input),query)},
   trace:{files:['快照','案例'],apply:([input,query]:unknown[])=>trace(readSnapshot(input),query)},
   'contrast-evidence':{files:['快照','左右案例'],apply:([input,query]:unknown[])=>compareEvidence(readSnapshot(input),query)},

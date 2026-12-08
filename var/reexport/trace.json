@@ -1,0 +1,770 @@
+{
+  "caseId": "mist/2026-05-15/full-time/general/monthly",
+  "subject": {
+    "area": "mist",
+    "date": "2026-05-15",
+    "mode": "full-time",
+    "group": "general",
+    "basis": "monthly"
+  },
+  "amount": {
+    "status": "resolved",
+    "chosen": {
+      "id": "c0c41efe8e02ac5806f0af0ef46c828a",
+      "area": "mist",
+      "omit": [],
+      "group": "general",
+      "mode": "all",
+      "period": {
+        "from": "2026-02-01",
+        "until": null
+      },
+      "modality": "active",
+      "semantic": {
+        "basis": "monthly",
+        "cents": 216000
+      },
+      "review": {
+        "decision": "approve",
+        "fact": "c0c41efe8e02ac5806f0af0ef46c828a",
+        "fingerprint": "de4778467102e7accdf92b38e1d5fff29fcc1c5f06e98c6ee0bf7fdd02d2ba30",
+        "reviewer": "在途回单核对员·周砚",
+        "reason": "回单已按旧版原句核对地区、生效日期、金额单位与列表语境；若重定位证明仅为版式变化，同意随重定位结果沿用。",
+        "origin": {
+          "via": "manual-correspondence",
+          "oldFact": "49df28306c3b4fabee93d3a295ef4a9b",
+          "oldFingerprint": "5b9943185422ac398b0bf0db923134bcb7c1bc9354695837c9711305730ce733",
+          "linkId": "L-1cb560195ae0",
+          "carryReason": "编辑 档案核对员·林旬 已手工确认对应关系（台账 419c323bff00675df8ac117b80828994，链接 L-1cb560195ae0）：两处同额候选均在“一、雾岫市自2026年2月1日起正式施行”语境下，范围与日期一致；（一）的条款核心“月最低工资调整为2,160元/月”与旧版原句逐字对应，（二）带“同题旧例，措辞近似，待人工辨认”说明语，属混入的另一出处。确认旧证据对应（一）的新片段；（二）未核，不沿用旧结论。 选定新片段 c0c41efe8e02ac5806f0af0ef46c828a；同条其他候选未获确认，不沿用旧结论。",
+          "ledgerId": "419c323bff00675df8ac117b80828994",
+          "correspondence": {
+            "reviewer": "档案核对员·林旬",
+            "reason": "两处同额候选均在“一、雾岫市自2026年2月1日起正式施行”语境下，范围与日期一致；（一）的条款核心“月最低工资调整为2,160元/月”与旧版原句逐字对应，（二）带“同题旧例，措辞近似，待人工辨认”说明语，属混入的另一出处。确认旧证据对应（一）的新片段；（二）未核，不沿用旧结论。"
+          }
+        }
+      },
+      "evidence": [
+        {
+          "role": "heading",
+          "span": {
+            "start": 26,
+            "end": 46,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          },
+          "document": "city",
+          "version": 1,
+          "authority": "雾岫工资资料组",
+          "kind": "notice",
+          "published": "2026-01-10"
+        },
+        {
+          "role": "scope",
+          "span": {
+            "start": 28,
+            "end": 31,
+            "text": "雾岫市"
+          },
+          "document": "city",
+          "version": 1,
+          "authority": "雾岫工资资料组",
+          "kind": "notice",
+          "published": "2026-01-10"
+        },
+        {
+          "role": "date",
+          "span": {
+            "start": 32,
+            "end": 41,
+            "text": "2026年2月1日"
+          },
+          "document": "city",
+          "version": 1,
+          "authority": "雾岫工资资料组",
+          "kind": "notice",
+          "published": "2026-01-10"
+        },
+        {
+          "role": "clause",
+          "span": {
+            "start": 82,
+            "end": 101,
+            "text": "（一）月最低工资调整为2,160元/月"
+          },
+          "document": "city",
+          "version": 1,
+          "authority": "雾岫工资资料组",
+          "kind": "notice",
+          "published": "2026-01-10"
+        },
+        {
+          "role": "modality",
+          "span": {
+            "start": 90,
+            "end": 93,
+            "text": "调整为"
+          },
+          "document": "city",
+          "version": 1,
+          "authority": "雾岫工资资料组",
+          "kind": "notice",
+          "published": "2026-01-10"
+        },
+        {
+          "role": "amount",
+          "span": {
+            "start": 93,
+            "end": 101,
+            "text": "2,160元/月"
+          },
+          "document": "city",
+          "version": 1,
+          "authority": "雾岫工资资料组",
+          "kind": "notice",
+          "published": "2026-01-10"
+        }
+      ]
+    },
+    "alternatives": [
+      {
+        "id": "c0c41efe8e02ac5806f0af0ef46c828a",
+        "area": "mist",
+        "omit": [],
+        "group": "general",
+        "mode": "all",
+        "period": {
+          "from": "2026-02-01",
+          "until": null
+        },
+        "modality": "active",
+        "semantic": {
+          "basis": "monthly",
+          "cents": 216000
+        },
+        "review": {
+          "decision": "approve",
+          "fact": "c0c41efe8e02ac5806f0af0ef46c828a",
+          "fingerprint": "de4778467102e7accdf92b38e1d5fff29fcc1c5f06e98c6ee0bf7fdd02d2ba30",
+          "reviewer": "在途回单核对员·周砚",
+          "reason": "回单已按旧版原句核对地区、生效日期、金额单位与列表语境；若重定位证明仅为版式变化，同意随重定位结果沿用。",
+          "origin": {
+            "via": "manual-correspondence",
+            "oldFact": "49df28306c3b4fabee93d3a295ef4a9b",
+            "oldFingerprint": "5b9943185422ac398b0bf0db923134bcb7c1bc9354695837c9711305730ce733",
+            "linkId": "L-1cb560195ae0",
+            "carryReason": "编辑 档案核对员·林旬 已手工确认对应关系（台账 419c323bff00675df8ac117b80828994，链接 L-1cb560195ae0）：两处同额候选均在“一、雾岫市自2026年2月1日起正式施行”语境下，范围与日期一致；（一）的条款核心“月最低工资调整为2,160元/月”与旧版原句逐字对应，（二）带“同题旧例，措辞近似，待人工辨认”说明语，属混入的另一出处。确认旧证据对应（一）的新片段；（二）未核，不沿用旧结论。 选定新片段 c0c41efe8e02ac5806f0af0ef46c828a；同条其他候选未获确认，不沿用旧结论。",
+            "ledgerId": "419c323bff00675df8ac117b80828994",
+            "correspondence": {
+              "reviewer": "档案核对员·林旬",
+              "reason": "两处同额候选均在“一、雾岫市自2026年2月1日起正式施行”语境下，范围与日期一致；（一）的条款核心“月最低工资调整为2,160元/月”与旧版原句逐字对应，（二）带“同题旧例，措辞近似，待人工辨认”说明语，属混入的另一出处。确认旧证据对应（一）的新片段；（二）未核，不沿用旧结论。"
+            }
+          }
+        },
+        "evidence": [
+          {
+            "role": "heading",
+            "span": {
+              "start": 26,
+              "end": 46,
+              "text": "一、雾岫市自2026年2月1日起正式施行"
+            },
+            "document": "city",
+            "version": 1,
+            "authority": "雾岫工资资料组",
+            "kind": "notice",
+            "published": "2026-01-10"
+          },
+          {
+            "role": "scope",
+            "span": {
+              "start": 28,
+              "end": 31,
+              "text": "雾岫市"
+            },
+            "document": "city",
+            "version": 1,
+            "authority": "雾岫工资资料组",
+            "kind": "notice",
+            "published": "2026-01-10"
+          },
+          {
+            "role": "date",
+            "span": {
+              "start": 32,
+              "end": 41,
+              "text": "2026年2月1日"
+            },
+            "document": "city",
+            "version": 1,
+            "authority": "雾岫工资资料组",
+            "kind": "notice",
+            "published": "2026-01-10"
+          },
+          {
+            "role": "clause",
+            "span": {
+              "start": 82,
+              "end": 101,
+              "text": "（一）月最低工资调整为2,160元/月"
+            },
+            "document": "city",
+            "version": 1,
+            "authority": "雾岫工资资料组",
+            "kind": "notice",
+            "published": "2026-01-10"
+          },
+          {
+            "role": "modality",
+            "span": {
+              "start": 90,
+              "end": 93,
+              "text": "调整为"
+            },
+            "document": "city",
+            "version": 1,
+            "authority": "雾岫工资资料组",
+            "kind": "notice",
+            "published": "2026-01-10"
+          },
+          {
+            "role": "amount",
+            "span": {
+              "start": 93,
+              "end": 101,
+              "text": "2,160元/月"
+            },
+            "document": "city",
+            "version": 1,
+            "authority": "雾岫工资资料组",
+            "kind": "notice",
+            "published": "2026-01-10"
+          }
+        ]
+      }
+    ],
+    "conflicts": [],
+    "excluded": [
+      {
+        "id": "0875a927e4371519c4da93fcc21218d9",
+        "reason": "pending-review",
+        "description": "尚未有编辑核对通过",
+        "record": {
+          "id": "0875a927e4371519c4da93fcc21218d9",
+          "area": "mist",
+          "omit": [],
+          "group": "general",
+          "mode": "all",
+          "period": {
+            "from": "2026-02-01",
+            "until": null
+          },
+          "modality": "active",
+          "semantic": {
+            "basis": "monthly",
+            "cents": 216000
+          },
+          "review": null,
+          "evidence": [
+            {
+              "role": "heading",
+              "span": {
+                "start": 26,
+                "end": 46,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            },
+            {
+              "role": "scope",
+              "span": {
+                "start": 28,
+                "end": 31,
+                "text": "雾岫市"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            },
+            {
+              "role": "date",
+              "span": {
+                "start": 32,
+                "end": 41,
+                "text": "2026年2月1日"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            },
+            {
+              "role": "clause",
+              "span": {
+                "start": 103,
+                "end": 139,
+                "text": "（二）月最低工资调整为2,160元/月（同题旧例，措辞近似，待人工辨认）"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            },
+            {
+              "role": "modality",
+              "span": {
+                "start": 111,
+                "end": 114,
+                "text": "调整为"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            },
+            {
+              "role": "amount",
+              "span": {
+                "start": 114,
+                "end": 122,
+                "text": "2,160元/月"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            }
+          ]
+        }
+      }
+    ],
+    "edition": "pq-20261207-002-007-export-b"
+  },
+  "treatments": [
+    {
+      "component": "overtime",
+      "result": {
+        "status": "resolved",
+        "chosen": {
+          "id": "1cd9bb6591a01ce1f640a6e167df70c8",
+          "area": "mist",
+          "omit": [],
+          "group": "general",
+          "mode": "all",
+          "period": {
+            "from": "2026-02-01",
+            "until": null
+          },
+          "modality": "active",
+          "semantic": {
+            "component": "overtime",
+            "treatment": "excluded"
+          },
+          "review": {
+            "decision": "approve",
+            "fact": "1cd9bb6591a01ce1f640a6e167df70c8",
+            "fingerprint": "495cbd4a095dfadd928f9f4c64253927eaf81f998c34abebc1e8071ba6d5a0e9",
+            "reviewer": "在途回单核对员·周砚",
+            "reason": "回单已按旧版原句核对地区、生效日期、金额单位与列表语境；若重定位证明仅为版式变化，同意随重定位结果沿用。",
+            "origin": {
+              "via": "in-flight-receipt",
+              "oldFact": "219e3580045635d2a9421e588500cf0b",
+              "oldFingerprint": "5b9943185422ac398b0bf0db923134bcb7c1bc9354695837c9711305730ce733",
+              "linkId": "L-88ccd4f08fa4",
+              "carryReason": "同一事实的语义字段（金额/待遇、口径、范围、日期、效力）完全保留；证据片段逐字一致，证据已重锚到新原文片段 “一、雾岫市自2026年2月1日起正式施行”、“雾岫市”、“2026年2月1日” 的真实坐标。 在途回单（批次 pq007-inflight-20261208）含 在途回单核对员·周砚 的批准决定；范围与证据完整保留，可在接收时沿用。"
+            }
+          },
+          "evidence": [
+            {
+              "role": "heading",
+              "span": {
+                "start": 26,
+                "end": 46,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            },
+            {
+              "role": "scope",
+              "span": {
+                "start": 28,
+                "end": 31,
+                "text": "雾岫市"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            },
+            {
+              "role": "date",
+              "span": {
+                "start": 32,
+                "end": 41,
+                "text": "2026年2月1日"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            },
+            {
+              "role": "modality",
+              "span": {
+                "start": 42,
+                "end": 46,
+                "text": "正式施行"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            },
+            {
+              "role": "treatment",
+              "span": {
+                "start": 67,
+                "end": 71,
+                "text": "加班工资"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            },
+            {
+              "role": "clause",
+              "span": {
+                "start": 67,
+                "end": 74,
+                "text": "加班工资不计入"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            },
+            {
+              "role": "treatment",
+              "span": {
+                "start": 71,
+                "end": 74,
+                "text": "不计入"
+              },
+              "document": "city",
+              "version": 1,
+              "authority": "雾岫工资资料组",
+              "kind": "notice",
+              "published": "2026-01-10"
+            }
+          ]
+        },
+        "alternatives": [
+          {
+            "id": "1cd9bb6591a01ce1f640a6e167df70c8",
+            "area": "mist",
+            "omit": [],
+            "group": "general",
+            "mode": "all",
+            "period": {
+              "from": "2026-02-01",
+              "until": null
+            },
+            "modality": "active",
+            "semantic": {
+              "component": "overtime",
+              "treatment": "excluded"
+            },
+            "review": {
+              "decision": "approve",
+              "fact": "1cd9bb6591a01ce1f640a6e167df70c8",
+              "fingerprint": "495cbd4a095dfadd928f9f4c64253927eaf81f998c34abebc1e8071ba6d5a0e9",
+              "reviewer": "在途回单核对员·周砚",
+              "reason": "回单已按旧版原句核对地区、生效日期、金额单位与列表语境；若重定位证明仅为版式变化，同意随重定位结果沿用。",
+              "origin": {
+                "via": "in-flight-receipt",
+                "oldFact": "219e3580045635d2a9421e588500cf0b",
+                "oldFingerprint": "5b9943185422ac398b0bf0db923134bcb7c1bc9354695837c9711305730ce733",
+                "linkId": "L-88ccd4f08fa4",
+                "carryReason": "同一事实的语义字段（金额/待遇、口径、范围、日期、效力）完全保留；证据片段逐字一致，证据已重锚到新原文片段 “一、雾岫市自2026年2月1日起正式施行”、“雾岫市”、“2026年2月1日” 的真实坐标。 在途回单（批次 pq007-inflight-20261208）含 在途回单核对员·周砚 的批准决定；范围与证据完整保留，可在接收时沿用。"
+              }
+            },
+            "evidence": [
+              {
+                "role": "heading",
+                "span": {
+                  "start": 26,
+                  "end": 46,
+                  "text": "一、雾岫市自2026年2月1日起正式施行"
+                },
+                "document": "city",
+                "version": 1,
+                "authority": "雾岫工资资料组",
+                "kind": "notice",
+                "published": "2026-01-10"
+              },
+              {
+                "role": "scope",
+                "span": {
+                  "start": 28,
+                  "end": 31,
+                  "text": "雾岫市"
+                },
+                "document": "city",
+                "version": 1,
+                "authority": "雾岫工资资料组",
+                "kind": "notice",
+                "published": "2026-01-10"
+              },
+              {
+                "role": "date",
+                "span": {
+                  "start": 32,
+                  "end": 41,
+                  "text": "2026年2月1日"
+                },
+                "document": "city",
+                "version": 1,
+                "authority": "雾岫工资资料组",
+                "kind": "notice",
+                "published": "2026-01-10"
+              },
+              {
+                "role": "modality",
+                "span": {
+                  "start": 42,
+                  "end": 46,
+                  "text": "正式施行"
+                },
+                "document": "city",
+                "version": 1,
+                "authority": "雾岫工资资料组",
+                "kind": "notice",
+                "published": "2026-01-10"
+              },
+              {
+                "role": "treatment",
+                "span": {
+                  "start": 67,
+                  "end": 71,
+                  "text": "加班工资"
+                },
+                "document": "city",
+                "version": 1,
+                "authority": "雾岫工资资料组",
+                "kind": "notice",
+                "published": "2026-01-10"
+              },
+              {
+                "role": "clause",
+                "span": {
+                  "start": 67,
+                  "end": 74,
+                  "text": "加班工资不计入"
+                },
+                "document": "city",
+                "version": 1,
+                "authority": "雾岫工资资料组",
+                "kind": "notice",
+                "published": "2026-01-10"
+              },
+              {
+                "role": "treatment",
+                "span": {
+                  "start": 71,
+                  "end": 74,
+                  "text": "不计入"
+                },
+                "document": "city",
+                "version": 1,
+                "authority": "雾岫工资资料组",
+                "kind": "notice",
+                "published": "2026-01-10"
+              }
+            ]
+          }
+        ],
+        "conflicts": [],
+        "excluded": [],
+        "edition": "pq-20261207-002-007-export-b"
+      }
+    },
+    {
+      "component": "night-allowance",
+      "result": {
+        "status": "missing",
+        "chosen": null,
+        "alternatives": [],
+        "conflicts": [],
+        "excluded": [
+          {
+            "id": "2c2d5cd23a50453b09f0b0d19acb02c5",
+            "reason": "pending-review",
+            "description": "尚未有编辑核对通过",
+            "record": {
+              "id": "2c2d5cd23a50453b09f0b0d19acb02c5",
+              "area": "mist",
+              "omit": [],
+              "group": "general",
+              "mode": "all",
+              "period": {
+                "from": "2026-02-01",
+                "until": null
+              },
+              "modality": "active",
+              "semantic": {
+                "component": "night-allowance",
+                "treatment": "included"
+              },
+              "review": null,
+              "evidence": [
+                {
+                  "role": "heading",
+                  "span": {
+                    "start": 26,
+                    "end": 46,
+                    "text": "一、雾岫市自2026年2月1日起正式施行"
+                  },
+                  "document": "city",
+                  "version": 1,
+                  "authority": "雾岫工资资料组",
+                  "kind": "notice",
+                  "published": "2026-01-10"
+                },
+                {
+                  "role": "scope",
+                  "span": {
+                    "start": 28,
+                    "end": 31,
+                    "text": "雾岫市"
+                  },
+                  "document": "city",
+                  "version": 1,
+                  "authority": "雾岫工资资料组",
+                  "kind": "notice",
+                  "published": "2026-01-10"
+                },
+                {
+                  "role": "date",
+                  "span": {
+                    "start": 32,
+                    "end": 41,
+                    "text": "2026年2月1日"
+                  },
+                  "document": "city",
+                  "version": 1,
+                  "authority": "雾岫工资资料组",
+                  "kind": "notice",
+                  "published": "2026-01-10"
+                },
+                {
+                  "role": "modality",
+                  "span": {
+                    "start": 42,
+                    "end": 46,
+                    "text": "正式施行"
+                  },
+                  "document": "city",
+                  "version": 1,
+                  "authority": "雾岫工资资料组",
+                  "kind": "notice",
+                  "published": "2026-01-10"
+                },
+                {
+                  "role": "treatment",
+                  "span": {
+                    "start": 75,
+                    "end": 79,
+                    "text": "夜班津贴"
+                  },
+                  "document": "city",
+                  "version": 1,
+                  "authority": "雾岫工资资料组",
+                  "kind": "notice",
+                  "published": "2026-01-10"
+                },
+                {
+                  "role": "clause",
+                  "span": {
+                    "start": 75,
+                    "end": 81,
+                    "text": "夜班津贴计入"
+                  },
+                  "document": "city",
+                  "version": 1,
+                  "authority": "雾岫工资资料组",
+                  "kind": "notice",
+                  "published": "2026-01-10"
+                },
+                {
+                  "role": "treatment",
+                  "span": {
+                    "start": 79,
+                    "end": 81,
+                    "text": "计入"
+                  },
+                  "document": "city",
+                  "version": 1,
+                  "authority": "雾岫工资资料组",
+                  "kind": "notice",
+                  "published": "2026-01-10"
+                }
+              ]
+            }
+          }
+        ],
+        "edition": "pq-20261207-002-007-export-b"
+      }
+    },
+    {
+      "component": "heat-allowance",
+      "result": {
+        "status": "missing",
+        "chosen": null,
+        "alternatives": [],
+        "conflicts": [],
+        "excluded": [],
+        "edition": "pq-20261207-002-007-export-b"
+      }
+    },
+    {
+      "component": "food-lodging",
+      "result": {
+        "status": "missing",
+        "chosen": null,
+        "alternatives": [],
+        "conflicts": [],
+        "excluded": [],
+        "edition": "pq-20261207-002-007-export-b"
+      }
+    },
+    {
+      "component": "statutory-benefit",
+      "result": {
+        "status": "missing",
+        "chosen": null,
+        "alternatives": [],
+        "conflicts": [],
+        "excluded": [],
+        "edition": "pq-20261207-002-007-export-b"
+      }
+    }
+  ]
+}

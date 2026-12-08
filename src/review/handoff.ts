@@ -70,7 +70,7 @@ export function manifest(snapshot:Snapshot,raw:unknown):Manifest{
   return {...body,digest:digestOf(body)};
 }
 
-function readManifest(snapshot:Snapshot,raw:unknown):Manifest {
+export function readManifest(snapshot:Snapshot,raw:unknown):Manifest {
   const fields=props(raw,['schema','corpus','batch','entries','digest']);
   need(fields.schema===1&&fields.corpus===snapshot.fingerprint,'manifest-stale','交接单版本不适用当前快照');
   const batch=key(fields.batch,'核对批次');
@@ -89,8 +89,16 @@ function readManifest(snapshot:Snapshot,raw:unknown):Manifest {
   return {...body,digest};
 }
 
-export function receive(snapshot:Snapshot,list:unknown,raw:unknown){
-  const sheet=readManifest(snapshot,list);
+export interface ReturnDecision {
+  fact:string;
+  fingerprint:string;
+  decision:'approve'|'reject';
+  reviewer:string;
+  reason:string;
+}
+
+/** 校验回单与交接单的绑定关系，返回带交接单指纹的决定列表。 */
+export function readReturn(sheet:Manifest,raw:unknown):{batch:string;manifest:string;decisions:ReturnDecision[]} {
   const fields=props(raw,['batch','manifest','decisions']);
   need(fields.batch===sheet.batch&&fields.manifest===sheet.digest,'handoff-binding','核对回单和交接单不匹配');
   const entries=new Map(sheet.entries.map(row=>[row.id,row]));
@@ -106,6 +114,13 @@ export function receive(snapshot:Snapshot,list:unknown,raw:unknown){
       reason:string(row.reason,'核对说明',1200)
     };
   }),x=>x.fact);
+  return {batch:fields.batch as string,manifest:fields.manifest as string,decisions};
+}
+
+export function receive(snapshot:Snapshot,list:unknown,raw:unknown){
+  const sheet=readManifest(snapshot,list);
+  const returned=readReturn(sheet,raw);
+  const decisions=returned.decisions;
   const next=appendReviews(snapshot,decisions);
   const decided=new Set(decisions.map(d=>d.fact));
   return {

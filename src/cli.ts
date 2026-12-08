@@ -32,8 +32,9 @@ function parse(args:string[]):Arguments{
   return {name,paths,output};
 }
 
+function isCarry(name:Action){return name==='carry'||name==='receive-reexport';}
 function toWrite(name:Action,value:unknown){
-  if (name==='receive') return (value as ReturnType<typeof actions.receive.apply>).snapshot;
+  if (name==='receive'||isCarry(name)) return (value as {snapshot:unknown}).snapshot;
   return value;
 }
 
@@ -47,8 +48,9 @@ async function main(args:string[]){
   const result=actions[cmd.name].apply(files);
   if (cmd.output){
     const receipt=await publishJson(cmd.output,toWrite(cmd.name,result));
-    const review=cmd.name==='receive'?(result as ReturnType<typeof actions.receive.apply>).receipt:undefined;
-    process.stdout.write(JSON.stringify({...receipt,review})+'\n');
+    const review=cmd.name==='receive'?(result as ReturnType<typeof actions.receive.apply>).receipt:
+      isCarry(cmd.name)?(result as ReturnType<typeof actions.carry.apply>).carry:undefined;
+    process.stdout.write(JSON.stringify({...receipt,...(review?{review}:{})})+'\n');
   } else {
     process.stdout.write(JSON.stringify(result,null,2)+'\n');
   }

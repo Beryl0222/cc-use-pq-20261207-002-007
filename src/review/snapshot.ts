@@ -1,6 +1,6 @@
 import type {Corpus,Document,Fact,Finding,ReviewItem,Snapshot,SourceRef} from '../model.js';
 import {corpus as canonicalCorpus,Places} from '../core/corpus.js';
-import {array,hash,key,lex,need,props,readEnum,reference,string,unique} from '../core/value.js';
+import {array,hash,InputError,key,lex,need,props,readEnum,reference,string,unique} from '../core/value.js';
 import {extract} from '../extract/interpret.js';
 
 export interface Assignment {
@@ -48,8 +48,27 @@ export function factFingerprint(base:Pick<Snapshot,'fingerprint'>,fact:Fact){
   return hash({snapshot:base.fingerprint,fact});
 }
 
+function origin(raw:unknown):ReviewItem['origin'] {
+  if (raw===undefined) return undefined;
+  const o=props(raw,['via','oldFact','oldFingerprint','linkId','carryReason'],['ledgerId','correspondence']);
+  const via=readEnum(o.via,['old-review','in-flight-receipt','manual-correspondence'],'沿用来源');
+  const oldFact=key(o.oldFact,'旧事实编号');
+  const oldFingerprint=string(o.oldFingerprint,'旧快照指纹',64);
+  if (!/^[a-f0-9]{64}$/.test(oldFingerprint)) throw new InputError('origin-fingerprint','沿用链条中的旧快照指纹格式无效');
+  const linkId=key(o.linkId,'重定位链接');
+  const carryReason=string(o.carryReason,'沿用原因',1200);
+  let correspondence:{reviewer:string;reason:string}|undefined;
+  if (o.correspondence!==undefined){
+    const c=props(o.correspondence,['reviewer','reason']);
+    correspondence={reviewer:string(c.reviewer,'对应确认人',80).trim(),reason:string(c.reason,'对应确认说明',1200).trim()};
+  }
+  return {via,oldFact,oldFingerprint,linkId,carryReason,
+    ...(o.ledgerId===undefined?{}:{ledgerId:key(o.ledgerId,'对应台账')}),
+    ...(correspondence?{correspondence}:{})};
+}
+
 function item(raw:unknown):ReviewItem{
-  const row=props(raw,['decision','fact','fingerprint','reviewer','reason']);
+  const row=props(raw,['decision','fact','fingerprint','reviewer','reason'],['origin']);
   const fingerprint=string(row.fingerprint,'证据指纹',64);
   need(/^[a-f0-9]{64}$/.test(fingerprint),'fingerprint','证据指纹格式无效');
   return {
@@ -57,7 +76,8 @@ function item(raw:unknown):ReviewItem{
     fact:key(row.fact,'事实编号'),
     fingerprint,
     reviewer:string(row.reviewer,'核对人',80).trim(),
-    reason:string(row.reason,'核对说明',1200).trim()
+    reason:string(row.reason,'核对说明',1200).trim(),
+    ...(row.origin===undefined?{}:{origin:origin(row.origin)})
   };
 }
 

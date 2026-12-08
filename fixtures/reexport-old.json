@@ -1,0 +1,21 @@
+{
+  "edition": "pq-20261207-002-007-export-a",
+  "districts": [
+    { "id": "mist", "label": "雾岫市", "aliases": ["雾岫"], "parent": null },
+    { "id": "lake", "label": "泽桥区", "aliases": ["泽桥"], "parent": "mist" },
+    { "id": "yard", "label": "泽桥港区", "aliases": ["泽桥港"], "parent": "lake" },
+    { "id": "ridge", "label": "风岭县", "aliases": ["风岭"], "parent": "mist" },
+    { "id": "reed", "label": "白苇镇", "aliases": ["白苇"], "parent": "ridge" }
+  ],
+  "documents": [
+    {
+      "id": "city",
+      "version": 1,
+      "authority": "雾岫工资资料组",
+      "kind": "notice",
+      "published": "2026-01-10",
+      "area": "mist",
+      "text": "一、雾岫市自2026年2月1日起正式施行\n月最低工资调整为2,160元/月；小时最低工资调整为21.50元/小时。\n加班工资不计入；夜班津贴不计入。\n二、泽桥区自2026年3月1日起正式施行\n不含泽桥港区，月最低工资调整为2,320元/月。\n三、风岭县自2026年4月1日至2026年6月30日正式施行\n月最低工资调整为2,280元/月。"
+    }
+  ]
+}

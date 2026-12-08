@@ -108,12 +108,24 @@ export interface Extraction {
   facts:Fact[];
   issues:Finding[];
 }
+export interface ReviewOrigin {
+  /** 沿用来源：旧快照内已有核对、在途回单，或编辑手工确认的对应关系。 */
+  via:'old-review'|'in-flight-receipt'|'manual-correspondence';
+  oldFact:string;
+  oldFingerprint:string;
+  linkId:string;
+  ledgerId?:string;
+  correspondence?:{reviewer:string;reason:string};
+  carryReason:string;
+}
 export interface ReviewItem {
   decision:'approve'|'reject';
   fact:string;
   fingerprint:string;
   reviewer:string;
   reason:string;
+  /** 重新导出沿用时记录的回查链条；普通核对没有该字段。 */
+  origin?:ReviewOrigin;
 }
 export interface Snapshot {
   schema:1;

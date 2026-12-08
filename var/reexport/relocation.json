@@ -1,0 +1,2622 @@
+{
+  "schema": 1,
+  "package": "pq-20261207-002-007-reexport",
+  "proof": {
+    "package": "pq-20261207-002-007-reexport",
+    "document": "city",
+    "version": 1,
+    "exportId": "EXP-20261208-07",
+    "exporter": "档案组文本导出工具（第二次导出）",
+    "exportedAt": "2026-12-08",
+    "note": "同一通知的两种文本导出之二：换行、全角数字与列表显示重排；同标题下混入一段很像的旧例，并有一处否定词真实变化。",
+    "oldFingerprint": "5b9943185422ac398b0bf0db923134bcb7c1bc9354695837c9711305730ce733",
+    "newFingerprint": "20c2b4d66e467ea8e1b8a8979e31f7ebff03c1e516d4baa08defcd1087400d4e"
+  },
+  "old": {
+    "fingerprint": "5b9943185422ac398b0bf0db923134bcb7c1bc9354695837c9711305730ce733",
+    "edition": "pq-20261207-002-007-export-a"
+  },
+  "current": {
+    "fingerprint": "20c2b4d66e467ea8e1b8a8979e31f7ebff03c1e516d4baa08defcd1087400d4e",
+    "edition": "pq-20261207-002-007-export-b"
+  },
+  "target": {
+    "document": "city",
+    "version": 1
+  },
+  "summary": {
+    "oldFacts": 6,
+    "newFacts": 7,
+    "layoutRelocated": 4,
+    "semanticChange": 1,
+    "duplicateChoice": 1,
+    "missingInNew": 0,
+    "addedInExport": 0,
+    "judgmentRequired": 2,
+    "carryableWithDecision": 4,
+    "inFlightEntries": 6,
+    "receiptDecisions": 6
+  },
+  "links": [
+    {
+      "linkId": "L-1cb560195ae0",
+      "kind": "duplicate-choice",
+      "oldFactId": "49df28306c3b4fabee93d3a295ef4a9b",
+      "newFactId": "c0c41efe8e02ac5806f0af0ef46c828a",
+      "suggestedNewFactId": "c0c41efe8e02ac5806f0af0ef46c828a",
+      "candidates": [
+        {
+          "factId": "c0c41efe8e02ac5806f0af0ef46c828a",
+          "score": 0.92,
+          "suggested": true,
+          "anchorScore": 0.892,
+          "clauseScore": 0.914,
+          "contextScore": 1,
+          "sentence": {
+            "clause": 6,
+            "start": 82,
+            "end": 102,
+            "text": "（一）月最低工资调整为2,160元/月。"
+          },
+          "anchors": [
+            {
+              "role": "heading",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 0,
+                "end": 20,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 26,
+                "end": 46,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "scope",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 2,
+                "end": 5,
+                "text": "雾岫市"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 28,
+                "end": 31,
+                "text": "雾岫市"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "date",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 6,
+                "end": 15,
+                "text": "2026年2月1日"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 32,
+                "end": 41,
+                "text": "2026年2月1日"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "clause",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 21,
+                "end": 37,
+                "text": "月最低工资调整为2,160元/月"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 82,
+                "end": 101,
+                "text": "（一）月最低工资调整为2,160元/月"
+              },
+              "match": "changed",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "modality",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 26,
+                "end": 29,
+                "text": "调整为"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 90,
+                "end": 93,
+                "text": "调整为"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "amount",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "amount",
+                "start": 29,
+                "end": 37,
+                "text": "2,160元/月"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "amount",
+                "start": 93,
+                "end": 101,
+                "text": "2,160元/月"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            }
+          ],
+          "semanticDiffs": [],
+          "guards": []
+        },
+        {
+          "factId": "0875a927e4371519c4da93fcc21218d9",
+          "score": 0.83,
+          "suggested": false,
+          "anchorScore": 0.892,
+          "clauseScore": 0.615,
+          "contextScore": 1,
+          "sentence": {
+            "clause": 7,
+            "start": 103,
+            "end": 140,
+            "text": "（二）月最低工资调整为2,160元/月（同题旧例，措辞近似，待人工辨认）。"
+          },
+          "anchors": [
+            {
+              "role": "heading",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 0,
+                "end": 20,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 26,
+                "end": 46,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "scope",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 2,
+                "end": 5,
+                "text": "雾岫市"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 28,
+                "end": 31,
+                "text": "雾岫市"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "date",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 6,
+                "end": 15,
+                "text": "2026年2月1日"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 32,
+                "end": 41,
+                "text": "2026年2月1日"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "clause",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 21,
+                "end": 37,
+                "text": "月最低工资调整为2,160元/月"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 103,
+                "end": 139,
+                "text": "（二）月最低工资调整为2,160元/月（同题旧例，措辞近似，待人工辨认）"
+              },
+              "match": "changed",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "modality",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 26,
+                "end": 29,
+                "text": "调整为"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 111,
+                "end": 114,
+                "text": "调整为"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "amount",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "amount",
+                "start": 29,
+                "end": 37,
+                "text": "2,160元/月"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "amount",
+                "start": 114,
+                "end": 122,
+                "text": "2,160元/月"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            }
+          ],
+          "semanticDiffs": [],
+          "guards": []
+        }
+      ],
+      "previousSentence": {
+        "clause": 2,
+        "start": 21,
+        "end": 38,
+        "text": "月最低工资调整为2,160元/月；"
+      },
+      "currentSentence": {
+        "clause": 6,
+        "start": 82,
+        "end": 102,
+        "text": "（一）月最低工资调整为2,160元/月。"
+      },
+      "anchors": [
+        {
+          "role": "heading",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "heading",
+            "start": 0,
+            "end": 20,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "heading",
+            "start": 26,
+            "end": 46,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "scope",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "scope",
+            "start": 2,
+            "end": 5,
+            "text": "雾岫市"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "scope",
+            "start": 28,
+            "end": 31,
+            "text": "雾岫市"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "date",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 6,
+            "end": 15,
+            "text": "2026年2月1日"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 32,
+            "end": 41,
+            "text": "2026年2月1日"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "clause",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "clause",
+            "start": 21,
+            "end": 37,
+            "text": "月最低工资调整为2,160元/月"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "clause",
+            "start": 82,
+            "end": 101,
+            "text": "（一）月最低工资调整为2,160元/月"
+          },
+          "match": "changed",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "modality",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "modality",
+            "start": 26,
+            "end": 29,
+            "text": "调整为"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "modality",
+            "start": 90,
+            "end": 93,
+            "text": "调整为"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "amount",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "amount",
+            "start": 29,
+            "end": 37,
+            "text": "2,160元/月"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "amount",
+            "start": 93,
+            "end": 101,
+            "text": "2,160元/月"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        }
+      ],
+      "semanticDiffs": [],
+      "guards": [],
+      "context": {
+        "scopeMatch": true,
+        "periodMatch": true,
+        "modalityMatch": true,
+        "headingMatch": true
+      },
+      "inFlight": {
+        "batch": "pq007-inflight-20261208",
+        "manifestDigest": "375f933e58be714ef7f2275847cbe5782fd10f8e374bd9f0cec0fa03ddbd98d0",
+        "inManifest": true,
+        "receiptReturned": true,
+        "decision": {
+          "fact": "49df28306c3b4fabee93d3a295ef4a9b",
+          "fingerprint": "40ac1d869e7488b32c99f091f5c637b95ec15f931460339cd050c6134862cc4e",
+          "decision": "approve",
+          "reviewer": "在途回单核对员·周砚",
+          "reason": "回单已按旧版原句核对地区、生效日期、金额单位与列表语境；若重定位证明仅为版式变化，同意随重定位结果沿用。"
+        }
+      },
+      "oldReview": null,
+      "carry": {
+        "eligible": false,
+        "decisionSource": null,
+        "reason": "存在两个同额且同语境的候选证据，未经编辑手工确认对应关系前不得沿用旧结论。",
+        "blockedCode": "duplicate-awaiting-correspondence"
+      },
+      "judgmentCode": "duplicate-amount-choice",
+      "judgmentExplanation": "旧事实“月金额 2160.00”的同一金额在新原文两个（或多个）小标题下出现，附近范围、日期与条款语境同样吻合；机器按语境给出排序建议，出处对应保持待人工选择。"
+    },
+    {
+      "linkId": "L-6821cb4bfb4c",
+      "kind": "layout-relocated",
+      "oldFactId": "c4047cf3c80e34ad5229ca9868d3fe7b",
+      "newFactId": "9be047868906f0a20143f83978d49eec",
+      "suggestedNewFactId": "9be047868906f0a20143f83978d49eec",
+      "candidates": [
+        {
+          "factId": "9be047868906f0a20143f83978d49eec",
+          "score": 0.987,
+          "suggested": true,
+          "anchorScore": 0.973,
+          "clauseScore": 1,
+          "contextScore": 1,
+          "sentence": {
+            "clause": 3,
+            "start": 47,
+            "end": 66,
+            "text": "小时最低工资调整为２１．５０元／小时。"
+          },
+          "anchors": [
+            {
+              "role": "heading",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 0,
+                "end": 20,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 26,
+                "end": 46,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "scope",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 2,
+                "end": 5,
+                "text": "雾岫市"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 28,
+                "end": 31,
+                "text": "雾岫市"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "date",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 6,
+                "end": 15,
+                "text": "2026年2月1日"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 32,
+                "end": 41,
+                "text": "2026年2月1日"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "clause",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 38,
+                "end": 56,
+                "text": "小时最低工资调整为21.50元/小时"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 47,
+                "end": 65,
+                "text": "小时最低工资调整为２１．５０元／小时"
+              },
+              "match": "normalized",
+              "transforms": [
+                "normalized-equivalent"
+              ],
+              "semanticHits": []
+            },
+            {
+              "role": "modality",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 44,
+                "end": 47,
+                "text": "调整为"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 53,
+                "end": 56,
+                "text": "调整为"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "amount",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "amount",
+                "start": 47,
+                "end": 56,
+                "text": "21.50元/小时"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "amount",
+                "start": 56,
+                "end": 65,
+                "text": "２１．５０元／小时"
+              },
+              "match": "normalized",
+              "transforms": [
+                "normalized-equivalent"
+              ],
+              "semanticHits": []
+            }
+          ],
+          "semanticDiffs": [],
+          "guards": []
+        }
+      ],
+      "previousSentence": {
+        "clause": 3,
+        "start": 38,
+        "end": 57,
+        "text": "小时最低工资调整为21.50元/小时。"
+      },
+      "currentSentence": {
+        "clause": 3,
+        "start": 47,
+        "end": 66,
+        "text": "小时最低工资调整为２１．５０元／小时。"
+      },
+      "anchors": [
+        {
+          "role": "heading",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "heading",
+            "start": 0,
+            "end": 20,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "heading",
+            "start": 26,
+            "end": 46,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "scope",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "scope",
+            "start": 2,
+            "end": 5,
+            "text": "雾岫市"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "scope",
+            "start": 28,
+            "end": 31,
+            "text": "雾岫市"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "date",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 6,
+            "end": 15,
+            "text": "2026年2月1日"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 32,
+            "end": 41,
+            "text": "2026年2月1日"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "clause",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "clause",
+            "start": 38,
+            "end": 56,
+            "text": "小时最低工资调整为21.50元/小时"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "clause",
+            "start": 47,
+            "end": 65,
+            "text": "小时最低工资调整为２１．５０元／小时"
+          },
+          "match": "normalized",
+          "transforms": [
+            "normalized-equivalent"
+          ],
+          "semanticHits": []
+        },
+        {
+          "role": "modality",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "modality",
+            "start": 44,
+            "end": 47,
+            "text": "调整为"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "modality",
+            "start": 53,
+            "end": 56,
+            "text": "调整为"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "amount",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "amount",
+            "start": 47,
+            "end": 56,
+            "text": "21.50元/小时"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "amount",
+            "start": 56,
+            "end": 65,
+            "text": "２１．５０元／小时"
+          },
+          "match": "normalized",
+          "transforms": [
+            "normalized-equivalent"
+          ],
+          "semanticHits": []
+        }
+      ],
+      "semanticDiffs": [],
+      "guards": [],
+      "context": {
+        "scopeMatch": true,
+        "periodMatch": true,
+        "modalityMatch": true,
+        "headingMatch": true
+      },
+      "inFlight": {
+        "batch": "pq007-inflight-20261208",
+        "manifestDigest": "375f933e58be714ef7f2275847cbe5782fd10f8e374bd9f0cec0fa03ddbd98d0",
+        "inManifest": true,
+        "receiptReturned": true,
+        "decision": {
+          "fact": "c4047cf3c80e34ad5229ca9868d3fe7b",
+          "fingerprint": "9873a63fddf7909ae849e37dd933fe181e66f19b579c945e6ecb6f87ba356914",
+          "decision": "approve",
+          "reviewer": "在途回单核对员·周砚",
+          "reason": "回单已按旧版原句核对地区、生效日期、金额单位与列表语境；若重定位证明仅为版式变化，同意随重定位结果沿用。"
+        }
+      },
+      "oldReview": null,
+      "carry": {
+        "eligible": true,
+        "decisionSource": "in-flight-receipt",
+        "reason": "同一事实的语义字段（金额/待遇、口径、范围、日期、效力）完全保留；差异仅为normalized-equivalent，证据已重锚到新原文片段 “一、雾岫市自2026年2月1日起正式施行”、“雾岫市”、“2026年2月1日” 的真实坐标。 在途回单（批次 pq007-inflight-20261208）含 在途回单核对员·周砚 的批准决定；范围与证据完整保留，可在接收时沿用。"
+      }
+    },
+    {
+      "linkId": "L-88ccd4f08fa4",
+      "kind": "layout-relocated",
+      "oldFactId": "219e3580045635d2a9421e588500cf0b",
+      "newFactId": "1cd9bb6591a01ce1f640a6e167df70c8",
+      "suggestedNewFactId": "1cd9bb6591a01ce1f640a6e167df70c8",
+      "candidates": [
+        {
+          "factId": "1cd9bb6591a01ce1f640a6e167df70c8",
+          "score": 1,
+          "suggested": true,
+          "anchorScore": 1,
+          "clauseScore": 1,
+          "contextScore": 1,
+          "sentence": {
+            "clause": 4,
+            "start": 67,
+            "end": 74,
+            "text": "加班工资不计入"
+          },
+          "anchors": [
+            {
+              "role": "heading",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 0,
+                "end": 20,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 26,
+                "end": 46,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "scope",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 2,
+                "end": 5,
+                "text": "雾岫市"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 28,
+                "end": 31,
+                "text": "雾岫市"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "date",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 6,
+                "end": 15,
+                "text": "2026年2月1日"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 32,
+                "end": 41,
+                "text": "2026年2月1日"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "modality",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 16,
+                "end": 20,
+                "text": "正式施行"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 42,
+                "end": 46,
+                "text": "正式施行"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "treatment",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "treatment",
+                "start": 58,
+                "end": 62,
+                "text": "加班工资"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "treatment",
+                "start": 67,
+                "end": 71,
+                "text": "加班工资"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "clause",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 58,
+                "end": 65,
+                "text": "加班工资不计入"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 67,
+                "end": 74,
+                "text": "加班工资不计入"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "treatment",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "treatment",
+                "start": 62,
+                "end": 65,
+                "text": "不计入"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "treatment",
+                "start": 71,
+                "end": 74,
+                "text": "不计入"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            }
+          ],
+          "semanticDiffs": [],
+          "guards": []
+        }
+      ],
+      "previousSentence": {
+        "clause": 4,
+        "start": 58,
+        "end": 66,
+        "text": "加班工资不计入；"
+      },
+      "currentSentence": {
+        "clause": 4,
+        "start": 67,
+        "end": 74,
+        "text": "加班工资不计入"
+      },
+      "anchors": [
+        {
+          "role": "heading",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "heading",
+            "start": 0,
+            "end": 20,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "heading",
+            "start": 26,
+            "end": 46,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "scope",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "scope",
+            "start": 2,
+            "end": 5,
+            "text": "雾岫市"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "scope",
+            "start": 28,
+            "end": 31,
+            "text": "雾岫市"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "date",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 6,
+            "end": 15,
+            "text": "2026年2月1日"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 32,
+            "end": 41,
+            "text": "2026年2月1日"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "modality",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "modality",
+            "start": 16,
+            "end": 20,
+            "text": "正式施行"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "modality",
+            "start": 42,
+            "end": 46,
+            "text": "正式施行"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "treatment",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "treatment",
+            "start": 58,
+            "end": 62,
+            "text": "加班工资"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "treatment",
+            "start": 67,
+            "end": 71,
+            "text": "加班工资"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "clause",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "clause",
+            "start": 58,
+            "end": 65,
+            "text": "加班工资不计入"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "clause",
+            "start": 67,
+            "end": 74,
+            "text": "加班工资不计入"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "treatment",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "treatment",
+            "start": 62,
+            "end": 65,
+            "text": "不计入"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "treatment",
+            "start": 71,
+            "end": 74,
+            "text": "不计入"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        }
+      ],
+      "semanticDiffs": [],
+      "guards": [],
+      "context": {
+        "scopeMatch": true,
+        "periodMatch": true,
+        "modalityMatch": true,
+        "headingMatch": true
+      },
+      "inFlight": {
+        "batch": "pq007-inflight-20261208",
+        "manifestDigest": "375f933e58be714ef7f2275847cbe5782fd10f8e374bd9f0cec0fa03ddbd98d0",
+        "inManifest": true,
+        "receiptReturned": true,
+        "decision": {
+          "fact": "219e3580045635d2a9421e588500cf0b",
+          "fingerprint": "1495db2e96cfb2ed3d1e327a9b658d9864c1418abfa37d012b3415fd9970ac04",
+          "decision": "approve",
+          "reviewer": "在途回单核对员·周砚",
+          "reason": "回单已按旧版原句核对地区、生效日期、金额单位与列表语境；若重定位证明仅为版式变化，同意随重定位结果沿用。"
+        }
+      },
+      "oldReview": null,
+      "carry": {
+        "eligible": true,
+        "decisionSource": "in-flight-receipt",
+        "reason": "同一事实的语义字段（金额/待遇、口径、范围、日期、效力）完全保留；证据片段逐字一致，证据已重锚到新原文片段 “一、雾岫市自2026年2月1日起正式施行”、“雾岫市”、“2026年2月1日” 的真实坐标。 在途回单（批次 pq007-inflight-20261208）含 在途回单核对员·周砚 的批准决定；范围与证据完整保留，可在接收时沿用。"
+      }
+    },
+    {
+      "linkId": "L-b65bf7add8cf",
+      "kind": "semantic-change",
+      "oldFactId": "31536dc6fe8565ffc4d03e3629b21bb8",
+      "newFactId": "2c2d5cd23a50453b09f0b0d19acb02c5",
+      "suggestedNewFactId": "2c2d5cd23a50453b09f0b0d19acb02c5",
+      "candidates": [
+        {
+          "factId": "2c2d5cd23a50453b09f0b0d19acb02c5",
+          "score": 0.884,
+          "suggested": true,
+          "anchorScore": 0.814,
+          "clauseScore": 0.923,
+          "contextScore": 1,
+          "sentence": {
+            "clause": 5,
+            "start": 75,
+            "end": 81,
+            "text": "夜班津贴计入"
+          },
+          "anchors": [
+            {
+              "role": "heading",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 0,
+                "end": 20,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 26,
+                "end": 46,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "scope",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 2,
+                "end": 5,
+                "text": "雾岫市"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 28,
+                "end": 31,
+                "text": "雾岫市"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "date",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 6,
+                "end": 15,
+                "text": "2026年2月1日"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 32,
+                "end": 41,
+                "text": "2026年2月1日"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "modality",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 16,
+                "end": 20,
+                "text": "正式施行"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 42,
+                "end": 46,
+                "text": "正式施行"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "treatment",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "treatment",
+                "start": 66,
+                "end": 70,
+                "text": "夜班津贴"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "treatment",
+                "start": 75,
+                "end": 79,
+                "text": "夜班津贴"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "clause",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 66,
+                "end": 73,
+                "text": "夜班津贴不计入"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 75,
+                "end": 81,
+                "text": "夜班津贴计入"
+              },
+              "match": "changed",
+              "transforms": [],
+              "semanticHits": [
+                {
+                  "code": "negation",
+                  "detail": "否定表述变化：不 → 无",
+                  "previous": "夜班津贴不计入",
+                  "current": "夜班津贴计入"
+                }
+              ]
+            },
+            {
+              "role": "treatment",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "treatment",
+                "start": 70,
+                "end": 73,
+                "text": "不计入"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "treatment",
+                "start": 79,
+                "end": 81,
+                "text": "计入"
+              },
+              "match": "changed",
+              "transforms": [],
+              "semanticHits": [
+                {
+                  "code": "negation",
+                  "detail": "否定表述变化：不 → 无",
+                  "previous": "不计入",
+                  "current": "计入"
+                }
+              ]
+            }
+          ],
+          "semanticDiffs": [
+            {
+              "field": "treatment",
+              "previous": "excluded",
+              "current": "included"
+            }
+          ],
+          "guards": [
+            {
+              "code": "negation",
+              "detail": "否定表述变化：不 → 无",
+              "previous": "夜班津贴不计入",
+              "current": "夜班津贴计入"
+            },
+            {
+              "code": "negation",
+              "detail": "否定表述变化：不 → 无",
+              "previous": "不计入",
+              "current": "计入"
+            }
+          ]
+        },
+        {
+          "factId": "1cd9bb6591a01ce1f640a6e167df70c8",
+          "score": 0.754,
+          "suggested": false,
+          "anchorScore": 0.764,
+          "clauseScore": 0.571,
+          "contextScore": 1,
+          "sentence": {
+            "clause": 4,
+            "start": 67,
+            "end": 74,
+            "text": "加班工资不计入"
+          },
+          "anchors": [
+            {
+              "role": "heading",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 0,
+                "end": 20,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 26,
+                "end": 46,
+                "text": "一、雾岫市自2026年2月1日起正式施行"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "scope",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 2,
+                "end": 5,
+                "text": "雾岫市"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 28,
+                "end": 31,
+                "text": "雾岫市"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "date",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 6,
+                "end": 15,
+                "text": "2026年2月1日"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 32,
+                "end": 41,
+                "text": "2026年2月1日"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "modality",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 16,
+                "end": 20,
+                "text": "正式施行"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 42,
+                "end": 46,
+                "text": "正式施行"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "treatment",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "treatment",
+                "start": 66,
+                "end": 70,
+                "text": "夜班津贴"
+              },
+              "current": null,
+              "match": "missing",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "clause",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 66,
+                "end": 73,
+                "text": "夜班津贴不计入"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 67,
+                "end": 74,
+                "text": "加班工资不计入"
+              },
+              "match": "changed",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "treatment",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "treatment",
+                "start": 70,
+                "end": 73,
+                "text": "不计入"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "treatment",
+                "start": 71,
+                "end": 74,
+                "text": "不计入"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            }
+          ],
+          "semanticDiffs": [
+            {
+              "field": "component",
+              "previous": "night-allowance",
+              "current": "overtime"
+            }
+          ],
+          "guards": []
+        }
+      ],
+      "previousSentence": {
+        "clause": 5,
+        "start": 66,
+        "end": 74,
+        "text": "夜班津贴不计入。"
+      },
+      "currentSentence": {
+        "clause": 5,
+        "start": 75,
+        "end": 81,
+        "text": "夜班津贴计入"
+      },
+      "anchors": [
+        {
+          "role": "heading",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "heading",
+            "start": 0,
+            "end": 20,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "heading",
+            "start": 26,
+            "end": 46,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "scope",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "scope",
+            "start": 2,
+            "end": 5,
+            "text": "雾岫市"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "scope",
+            "start": 28,
+            "end": 31,
+            "text": "雾岫市"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "date",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 6,
+            "end": 15,
+            "text": "2026年2月1日"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 32,
+            "end": 41,
+            "text": "2026年2月1日"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "modality",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "modality",
+            "start": 16,
+            "end": 20,
+            "text": "正式施行"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "modality",
+            "start": 42,
+            "end": 46,
+            "text": "正式施行"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "treatment",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "treatment",
+            "start": 66,
+            "end": 70,
+            "text": "夜班津贴"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "treatment",
+            "start": 75,
+            "end": 79,
+            "text": "夜班津贴"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "clause",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "clause",
+            "start": 66,
+            "end": 73,
+            "text": "夜班津贴不计入"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "clause",
+            "start": 75,
+            "end": 81,
+            "text": "夜班津贴计入"
+          },
+          "match": "changed",
+          "transforms": [],
+          "semanticHits": [
+            {
+              "code": "negation",
+              "detail": "否定表述变化：不 → 无",
+              "previous": "夜班津贴不计入",
+              "current": "夜班津贴计入"
+            }
+          ]
+        },
+        {
+          "role": "treatment",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "treatment",
+            "start": 70,
+            "end": 73,
+            "text": "不计入"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "treatment",
+            "start": 79,
+            "end": 81,
+            "text": "计入"
+          },
+          "match": "changed",
+          "transforms": [],
+          "semanticHits": [
+            {
+              "code": "negation",
+              "detail": "否定表述变化：不 → 无",
+              "previous": "不计入",
+              "current": "计入"
+            }
+          ]
+        }
+      ],
+      "semanticDiffs": [
+        {
+          "field": "treatment",
+          "previous": "excluded",
+          "current": "included"
+        }
+      ],
+      "guards": [
+        {
+          "code": "negation",
+          "detail": "否定表述变化：不 → 无",
+          "previous": "夜班津贴不计入",
+          "current": "夜班津贴计入"
+        },
+        {
+          "code": "negation",
+          "detail": "否定表述变化：不 → 无",
+          "previous": "不计入",
+          "current": "计入"
+        }
+      ],
+      "context": {
+        "scopeMatch": true,
+        "periodMatch": true,
+        "modalityMatch": true,
+        "headingMatch": true
+      },
+      "inFlight": {
+        "batch": "pq007-inflight-20261208",
+        "manifestDigest": "375f933e58be714ef7f2275847cbe5782fd10f8e374bd9f0cec0fa03ddbd98d0",
+        "inManifest": true,
+        "receiptReturned": true,
+        "decision": {
+          "fact": "31536dc6fe8565ffc4d03e3629b21bb8",
+          "fingerprint": "45410d7ff305080c930d08fb2c297b85eafe691b6593a49fd8b727b6054128ca",
+          "decision": "approve",
+          "reviewer": "在途回单核对员·周砚",
+          "reason": "回单已按旧版原句核对地区、生效日期、金额单位与列表语境；若重定位证明仅为版式变化，同意随重定位结果沿用。"
+        }
+      },
+      "oldReview": null,
+      "carry": {
+        "eligible": false,
+        "decisionSource": null,
+        "reason": "规范化只用于定位；对齐片段存在语义差异，必须重新核对，不能按纯排版沿用。",
+        "blockedCode": "semantic-change-needs-recheck"
+      },
+      "judgmentCode": "semantic-drift",
+      "judgmentExplanation": "语义差异：treatment: \"excluded\" → \"included\"；否定表述变化：不 → 无；否定表述变化：不 → 无"
+    },
+    {
+      "linkId": "L-6c0b6dfb2611",
+      "kind": "layout-relocated",
+      "oldFactId": "46a8c112be71c351ba4c00167e70b834",
+      "newFactId": "6a3ff6332505b00d3bae11e388463052",
+      "suggestedNewFactId": "6a3ff6332505b00d3bae11e388463052",
+      "candidates": [
+        {
+          "factId": "6a3ff6332505b00d3bae11e388463052",
+          "score": 0.934,
+          "suggested": true,
+          "anchorScore": 0.907,
+          "clauseScore": 0.936,
+          "contextScore": 1,
+          "sentence": {
+            "clause": 9,
+            "start": 162,
+            "end": 187,
+            "text": "（不含泽桥港区）月最低工资调整为2,320元/月。"
+          },
+          "anchors": [
+            {
+              "role": "heading",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 75,
+                "end": 95,
+                "text": "二、泽桥区自2026年3月1日起正式施行"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 141,
+                "end": 161,
+                "text": "二、泽桥区自2026年3月1日起正式施行"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "date",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 81,
+                "end": 90,
+                "text": "2026年3月1日"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 147,
+                "end": 156,
+                "text": "2026年3月1日"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "exception",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "exception",
+                "start": 96,
+                "end": 98,
+                "text": "不含"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "exception",
+                "start": 163,
+                "end": 165,
+                "text": "不含"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "clause",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 96,
+                "end": 119,
+                "text": "不含泽桥港区，月最低工资调整为2,320元/月"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 162,
+                "end": 186,
+                "text": "（不含泽桥港区）月最低工资调整为2,320元/月"
+              },
+              "match": "changed",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "scope",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 98,
+                "end": 102,
+                "text": "泽桥港区"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 165,
+                "end": 169,
+                "text": "泽桥港区"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "modality",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 108,
+                "end": 111,
+                "text": "调整为"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 175,
+                "end": 178,
+                "text": "调整为"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "amount",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "amount",
+                "start": 111,
+                "end": 119,
+                "text": "2,320元/月"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "amount",
+                "start": 178,
+                "end": 186,
+                "text": "2,320元/月"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            }
+          ],
+          "semanticDiffs": [],
+          "guards": []
+        }
+      ],
+      "previousSentence": {
+        "clause": 7,
+        "start": 96,
+        "end": 120,
+        "text": "不含泽桥港区，月最低工资调整为2,320元/月。"
+      },
+      "currentSentence": {
+        "clause": 9,
+        "start": 162,
+        "end": 187,
+        "text": "（不含泽桥港区）月最低工资调整为2,320元/月。"
+      },
+      "anchors": [
+        {
+          "role": "heading",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "heading",
+            "start": 75,
+            "end": 95,
+            "text": "二、泽桥区自2026年3月1日起正式施行"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "heading",
+            "start": 141,
+            "end": 161,
+            "text": "二、泽桥区自2026年3月1日起正式施行"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "date",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 81,
+            "end": 90,
+            "text": "2026年3月1日"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 147,
+            "end": 156,
+            "text": "2026年3月1日"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "exception",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "exception",
+            "start": 96,
+            "end": 98,
+            "text": "不含"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "exception",
+            "start": 163,
+            "end": 165,
+            "text": "不含"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "clause",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "clause",
+            "start": 96,
+            "end": 119,
+            "text": "不含泽桥港区，月最低工资调整为2,320元/月"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "clause",
+            "start": 162,
+            "end": 186,
+            "text": "（不含泽桥港区）月最低工资调整为2,320元/月"
+          },
+          "match": "changed",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "scope",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "scope",
+            "start": 98,
+            "end": 102,
+            "text": "泽桥港区"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "scope",
+            "start": 165,
+            "end": 169,
+            "text": "泽桥港区"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "modality",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "modality",
+            "start": 108,
+            "end": 111,
+            "text": "调整为"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "modality",
+            "start": 175,
+            "end": 178,
+            "text": "调整为"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "amount",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "amount",
+            "start": 111,
+            "end": 119,
+            "text": "2,320元/月"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "amount",
+            "start": 178,
+            "end": 186,
+            "text": "2,320元/月"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        }
+      ],
+      "semanticDiffs": [],
+      "guards": [],
+      "context": {
+        "scopeMatch": true,
+        "periodMatch": true,
+        "modalityMatch": true,
+        "headingMatch": true
+      },
+      "inFlight": {
+        "batch": "pq007-inflight-20261208",
+        "manifestDigest": "375f933e58be714ef7f2275847cbe5782fd10f8e374bd9f0cec0fa03ddbd98d0",
+        "inManifest": true,
+        "receiptReturned": true,
+        "decision": {
+          "fact": "46a8c112be71c351ba4c00167e70b834",
+          "fingerprint": "6eccd6d12e02d20b4d10e256291deb66501abbcf21aadc16838b305351152887",
+          "decision": "approve",
+          "reviewer": "在途回单核对员·周砚",
+          "reason": "回单已按旧版原句核对地区、生效日期、金额单位与列表语境；若重定位证明仅为版式变化，同意随重定位结果沿用。"
+        }
+      },
+      "oldReview": null,
+      "carry": {
+        "eligible": true,
+        "decisionSource": "in-flight-receipt",
+        "reason": "同一事实的语义字段（金额/待遇、口径、范围、日期、效力）完全保留；证据片段逐字一致，证据已重锚到新原文片段 “二、泽桥区自2026年3月1日起正式施行”、“2026年3月1日”、“不含” 的真实坐标。 在途回单（批次 pq007-inflight-20261208）含 在途回单核对员·周砚 的批准决定；范围与证据完整保留，可在接收时沿用。"
+      }
+    },
+    {
+      "linkId": "L-95f3b9977415",
+      "kind": "layout-relocated",
+      "oldFactId": "63f4b6320540c8d147226896925f5c9c",
+      "newFactId": "181ec4cb6148832be0a74356da0fedc5",
+      "suggestedNewFactId": "181ec4cb6148832be0a74356da0fedc5",
+      "candidates": [
+        {
+          "factId": "181ec4cb6148832be0a74356da0fedc5",
+          "score": 1,
+          "suggested": true,
+          "anchorScore": 1,
+          "clauseScore": 1,
+          "contextScore": 1,
+          "sentence": {
+            "clause": 11,
+            "start": 219,
+            "end": 236,
+            "text": "月最低工资调整为2,280元/月。"
+          },
+          "anchors": [
+            {
+              "role": "heading",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 121,
+                "end": 151,
+                "text": "三、风岭县自2026年4月1日至2026年6月30日正式施行"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "heading",
+                "start": 188,
+                "end": 218,
+                "text": "三、风岭县自2026年4月1日至2026年6月30日正式施行"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "scope",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 123,
+                "end": 126,
+                "text": "风岭县"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "scope",
+                "start": 190,
+                "end": 193,
+                "text": "风岭县"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "date",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 127,
+                "end": 136,
+                "text": "2026年4月1日"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 194,
+                "end": 203,
+                "text": "2026年4月1日"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "date",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 137,
+                "end": 147,
+                "text": "2026年6月30日"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "date",
+                "start": 204,
+                "end": 214,
+                "text": "2026年6月30日"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "clause",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 152,
+                "end": 168,
+                "text": "月最低工资调整为2,280元/月"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "clause",
+                "start": 219,
+                "end": 235,
+                "text": "月最低工资调整为2,280元/月"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "modality",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 157,
+                "end": 160,
+                "text": "调整为"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "modality",
+                "start": 224,
+                "end": 227,
+                "text": "调整为"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            },
+            {
+              "role": "amount",
+              "previous": {
+                "document": "city",
+                "version": 1,
+                "role": "amount",
+                "start": 160,
+                "end": 168,
+                "text": "2,280元/月"
+              },
+              "current": {
+                "document": "city",
+                "version": 1,
+                "role": "amount",
+                "start": 227,
+                "end": 235,
+                "text": "2,280元/月"
+              },
+              "match": "identical",
+              "transforms": [],
+              "semanticHits": []
+            }
+          ],
+          "semanticDiffs": [],
+          "guards": []
+        }
+      ],
+      "previousSentence": {
+        "clause": 9,
+        "start": 152,
+        "end": 169,
+        "text": "月最低工资调整为2,280元/月。"
+      },
+      "currentSentence": {
+        "clause": 11,
+        "start": 219,
+        "end": 236,
+        "text": "月最低工资调整为2,280元/月。"
+      },
+      "anchors": [
+        {
+          "role": "heading",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "heading",
+            "start": 121,
+            "end": 151,
+            "text": "三、风岭县自2026年4月1日至2026年6月30日正式施行"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "heading",
+            "start": 188,
+            "end": 218,
+            "text": "三、风岭县自2026年4月1日至2026年6月30日正式施行"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "scope",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "scope",
+            "start": 123,
+            "end": 126,
+            "text": "风岭县"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "scope",
+            "start": 190,
+            "end": 193,
+            "text": "风岭县"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "date",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 127,
+            "end": 136,
+            "text": "2026年4月1日"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 194,
+            "end": 203,
+            "text": "2026年4月1日"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "date",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 137,
+            "end": 147,
+            "text": "2026年6月30日"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "date",
+            "start": 204,
+            "end": 214,
+            "text": "2026年6月30日"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "clause",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "clause",
+            "start": 152,
+            "end": 168,
+            "text": "月最低工资调整为2,280元/月"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "clause",
+            "start": 219,
+            "end": 235,
+            "text": "月最低工资调整为2,280元/月"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "modality",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "modality",
+            "start": 157,
+            "end": 160,
+            "text": "调整为"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "modality",
+            "start": 224,
+            "end": 227,
+            "text": "调整为"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        },
+        {
+          "role": "amount",
+          "previous": {
+            "document": "city",
+            "version": 1,
+            "role": "amount",
+            "start": 160,
+            "end": 168,
+            "text": "2,280元/月"
+          },
+          "current": {
+            "document": "city",
+            "version": 1,
+            "role": "amount",
+            "start": 227,
+            "end": 235,
+            "text": "2,280元/月"
+          },
+          "match": "identical",
+          "transforms": [],
+          "semanticHits": []
+        }
+      ],
+      "semanticDiffs": [],
+      "guards": [],
+      "context": {
+        "scopeMatch": true,
+        "periodMatch": true,
+        "modalityMatch": true,
+        "headingMatch": true
+      },
+      "inFlight": {
+        "batch": "pq007-inflight-20261208",
+        "manifestDigest": "375f933e58be714ef7f2275847cbe5782fd10f8e374bd9f0cec0fa03ddbd98d0",
+        "inManifest": true,
+        "receiptReturned": true,
+        "decision": {
+          "fact": "63f4b6320540c8d147226896925f5c9c",
+          "fingerprint": "f49849c4cb694d8543c624313fe9f9fa805f793b015b9af3e15e395815bb92a3",
+          "decision": "approve",
+          "reviewer": "在途回单核对员·周砚",
+          "reason": "回单已按旧版原句核对地区、生效日期、金额单位与列表语境；若重定位证明仅为版式变化，同意随重定位结果沿用。"
+        }
+      },
+      "oldReview": null,
+      "carry": {
+        "eligible": true,
+        "decisionSource": "in-flight-receipt",
+        "reason": "同一事实的语义字段（金额/待遇、口径、范围、日期、效力）完全保留；证据片段逐字一致，证据已重锚到新原文片段 “三、风岭县自2026年4月1日至2026年6月30日正式施行”、“风岭县”、“2026年4月1日” 的真实坐标。 在途回单（批次 pq007-inflight-20261208）含 在途回单核对员·周砚 的批准决定；范围与证据完整保留，可在接收时沿用。"
+      }
+    }
+  ],
+  "added": [],
+  "inFlight": {
+    "batch": "pq007-inflight-20261208",
+    "manifestDigest": "375f933e58be714ef7f2275847cbe5782fd10f8e374bd9f0cec0fa03ddbd98d0",
+    "receiptReceived": 6,
+    "valid": true
+  },
+  "notes": [
+    "所有新坐标均为新原文的 JavaScript UTF-16 字符串下标（含起点、不含终点），并以 slice 复核；规范化字符串索引未用于任何坐标。",
+    "layoutKey 仅用于定位与版式比对；负号、否定词、数字单位、引语归属和辖区变化由语义守卫拦截，不按纯排版处理。"
+  ]
+}

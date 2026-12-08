@@ -1,0 +1,687 @@
+{
+  "schema": 1,
+  "corpus": {
+    "edition": "pq-20261207-002-007-export-b",
+    "districts": [
+      {
+        "id": "lake",
+        "label": "泽桥区",
+        "aliases": [
+          "泽桥"
+        ],
+        "parent": "mist"
+      },
+      {
+        "id": "mist",
+        "label": "雾岫市",
+        "aliases": [
+          "雾岫"
+        ],
+        "parent": null
+      },
+      {
+        "id": "reed",
+        "label": "白苇镇",
+        "aliases": [
+          "白苇"
+        ],
+        "parent": "ridge"
+      },
+      {
+        "id": "ridge",
+        "label": "风岭县",
+        "aliases": [
+          "风岭"
+        ],
+        "parent": "mist"
+      },
+      {
+        "id": "yard",
+        "label": "泽桥港区",
+        "aliases": [
+          "泽桥港"
+        ],
+        "parent": "lake"
+      }
+    ],
+    "documents": [
+      {
+        "id": "city",
+        "version": 1,
+        "authority": "雾岫工资资料组",
+        "kind": "notice",
+        "published": "2026-01-10",
+        "area": "mist",
+        "text": "档案组第二次文本导出：同一通知的文本重排与旧例混入\n一、雾岫市自2026年2月1日起正式施行\n小时最低工资调整为２１．５０元／小时。\n加班工资不计入\n夜班津贴计入\n（一）月最低工资调整为2,160元/月。\n（二）月最低工资调整为2,160元/月（同题旧例，措辞近似，待人工辨认）。\n二、泽桥区自2026年3月1日起正式施行\n（不含泽桥港区）月最低工资调整为2,320元/月。\n三、风岭县自2026年4月1日至2026年6月30日正式施行\n月最低工资调整为2,280元/月。"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "9be047868906f0a20143f83978d49eec",
+      "document": "city",
+      "version": 1,
+      "authority": "雾岫工资资料组",
+      "clause": 3,
+      "modality": "active",
+      "scope": {
+        "place": "mist",
+        "omit": [],
+        "mode": "all",
+        "group": "general"
+      },
+      "period": {
+        "from": "2026-02-01",
+        "until": null
+      },
+      "references": [
+        {
+          "document": "city",
+          "version": 1,
+          "role": "heading",
+          "span": {
+            "start": 26,
+            "end": 46,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "scope",
+          "span": {
+            "start": 28,
+            "end": 31,
+            "text": "雾岫市"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "date",
+          "span": {
+            "start": 32,
+            "end": 41,
+            "text": "2026年2月1日"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "clause",
+          "span": {
+            "start": 47,
+            "end": 65,
+            "text": "小时最低工资调整为２１．５０元／小时"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "modality",
+          "span": {
+            "start": 53,
+            "end": 56,
+            "text": "调整为"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "amount",
+          "span": {
+            "start": 56,
+            "end": 65,
+            "text": "２１．５０元／小时"
+          }
+        }
+      ],
+      "kind": "rate",
+      "basis": "hourly",
+      "cents": 2150
+    },
+    {
+      "id": "1cd9bb6591a01ce1f640a6e167df70c8",
+      "document": "city",
+      "version": 1,
+      "authority": "雾岫工资资料组",
+      "clause": 4,
+      "modality": "active",
+      "scope": {
+        "place": "mist",
+        "omit": [],
+        "mode": "all",
+        "group": "general"
+      },
+      "period": {
+        "from": "2026-02-01",
+        "until": null
+      },
+      "references": [
+        {
+          "document": "city",
+          "version": 1,
+          "role": "heading",
+          "span": {
+            "start": 26,
+            "end": 46,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "scope",
+          "span": {
+            "start": 28,
+            "end": 31,
+            "text": "雾岫市"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "date",
+          "span": {
+            "start": 32,
+            "end": 41,
+            "text": "2026年2月1日"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "modality",
+          "span": {
+            "start": 42,
+            "end": 46,
+            "text": "正式施行"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "treatment",
+          "span": {
+            "start": 67,
+            "end": 71,
+            "text": "加班工资"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "clause",
+          "span": {
+            "start": 67,
+            "end": 74,
+            "text": "加班工资不计入"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "treatment",
+          "span": {
+            "start": 71,
+            "end": 74,
+            "text": "不计入"
+          }
+        }
+      ],
+      "kind": "component",
+      "component": "overtime",
+      "treatment": "excluded"
+    },
+    {
+      "id": "2c2d5cd23a50453b09f0b0d19acb02c5",
+      "document": "city",
+      "version": 1,
+      "authority": "雾岫工资资料组",
+      "clause": 5,
+      "modality": "active",
+      "scope": {
+        "place": "mist",
+        "omit": [],
+        "mode": "all",
+        "group": "general"
+      },
+      "period": {
+        "from": "2026-02-01",
+        "until": null
+      },
+      "references": [
+        {
+          "document": "city",
+          "version": 1,
+          "role": "heading",
+          "span": {
+            "start": 26,
+            "end": 46,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "scope",
+          "span": {
+            "start": 28,
+            "end": 31,
+            "text": "雾岫市"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "date",
+          "span": {
+            "start": 32,
+            "end": 41,
+            "text": "2026年2月1日"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "modality",
+          "span": {
+            "start": 42,
+            "end": 46,
+            "text": "正式施行"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "treatment",
+          "span": {
+            "start": 75,
+            "end": 79,
+            "text": "夜班津贴"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "clause",
+          "span": {
+            "start": 75,
+            "end": 81,
+            "text": "夜班津贴计入"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "treatment",
+          "span": {
+            "start": 79,
+            "end": 81,
+            "text": "计入"
+          }
+        }
+      ],
+      "kind": "component",
+      "component": "night-allowance",
+      "treatment": "included"
+    },
+    {
+      "id": "c0c41efe8e02ac5806f0af0ef46c828a",
+      "document": "city",
+      "version": 1,
+      "authority": "雾岫工资资料组",
+      "clause": 6,
+      "modality": "active",
+      "scope": {
+        "place": "mist",
+        "omit": [],
+        "mode": "all",
+        "group": "general"
+      },
+      "period": {
+        "from": "2026-02-01",
+        "until": null
+      },
+      "references": [
+        {
+          "document": "city",
+          "version": 1,
+          "role": "heading",
+          "span": {
+            "start": 26,
+            "end": 46,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "scope",
+          "span": {
+            "start": 28,
+            "end": 31,
+            "text": "雾岫市"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "date",
+          "span": {
+            "start": 32,
+            "end": 41,
+            "text": "2026年2月1日"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "clause",
+          "span": {
+            "start": 82,
+            "end": 101,
+            "text": "（一）月最低工资调整为2,160元/月"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "modality",
+          "span": {
+            "start": 90,
+            "end": 93,
+            "text": "调整为"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "amount",
+          "span": {
+            "start": 93,
+            "end": 101,
+            "text": "2,160元/月"
+          }
+        }
+      ],
+      "kind": "rate",
+      "basis": "monthly",
+      "cents": 216000
+    },
+    {
+      "id": "0875a927e4371519c4da93fcc21218d9",
+      "document": "city",
+      "version": 1,
+      "authority": "雾岫工资资料组",
+      "clause": 7,
+      "modality": "active",
+      "scope": {
+        "place": "mist",
+        "omit": [],
+        "mode": "all",
+        "group": "general"
+      },
+      "period": {
+        "from": "2026-02-01",
+        "until": null
+      },
+      "references": [
+        {
+          "document": "city",
+          "version": 1,
+          "role": "heading",
+          "span": {
+            "start": 26,
+            "end": 46,
+            "text": "一、雾岫市自2026年2月1日起正式施行"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "scope",
+          "span": {
+            "start": 28,
+            "end": 31,
+            "text": "雾岫市"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "date",
+          "span": {
+            "start": 32,
+            "end": 41,
+            "text": "2026年2月1日"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "clause",
+          "span": {
+            "start": 103,
+            "end": 139,
+            "text": "（二）月最低工资调整为2,160元/月（同题旧例，措辞近似，待人工辨认）"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "modality",
+          "span": {
+            "start": 111,
+            "end": 114,
+            "text": "调整为"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "amount",
+          "span": {
+            "start": 114,
+            "end": 122,
+            "text": "2,160元/月"
+          }
+        }
+      ],
+      "kind": "rate",
+      "basis": "monthly",
+      "cents": 216000
+    },
+    {
+      "id": "6a3ff6332505b00d3bae11e388463052",
+      "document": "city",
+      "version": 1,
+      "authority": "雾岫工资资料组",
+      "clause": 9,
+      "modality": "active",
+      "scope": {
+        "place": "lake",
+        "omit": [
+          "yard"
+        ],
+        "mode": "all",
+        "group": "general"
+      },
+      "period": {
+        "from": "2026-03-01",
+        "until": null
+      },
+      "references": [
+        {
+          "document": "city",
+          "version": 1,
+          "role": "heading",
+          "span": {
+            "start": 141,
+            "end": 161,
+            "text": "二、泽桥区自2026年3月1日起正式施行"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "date",
+          "span": {
+            "start": 147,
+            "end": 156,
+            "text": "2026年3月1日"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "clause",
+          "span": {
+            "start": 162,
+            "end": 186,
+            "text": "（不含泽桥港区）月最低工资调整为2,320元/月"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "exception",
+          "span": {
+            "start": 163,
+            "end": 165,
+            "text": "不含"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "scope",
+          "span": {
+            "start": 165,
+            "end": 169,
+            "text": "泽桥港区"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "modality",
+          "span": {
+            "start": 175,
+            "end": 178,
+            "text": "调整为"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "amount",
+          "span": {
+            "start": 178,
+            "end": 186,
+            "text": "2,320元/月"
+          }
+        }
+      ],
+      "kind": "rate",
+      "basis": "monthly",
+      "cents": 232000
+    },
+    {
+      "id": "181ec4cb6148832be0a74356da0fedc5",
+      "document": "city",
+      "version": 1,
+      "authority": "雾岫工资资料组",
+      "clause": 11,
+      "modality": "active",
+      "scope": {
+        "place": "ridge",
+        "omit": [],
+        "mode": "all",
+        "group": "general"
+      },
+      "period": {
+        "from": "2026-04-01",
+        "until": "2026-06-30"
+      },
+      "references": [
+        {
+          "document": "city",
+          "version": 1,
+          "role": "heading",
+          "span": {
+            "start": 188,
+            "end": 218,
+            "text": "三、风岭县自2026年4月1日至2026年6月30日正式施行"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "scope",
+          "span": {
+            "start": 190,
+            "end": 193,
+            "text": "风岭县"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "date",
+          "span": {
+            "start": 194,
+            "end": 203,
+            "text": "2026年4月1日"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "date",
+          "span": {
+            "start": 204,
+            "end": 214,
+            "text": "2026年6月30日"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "clause",
+          "span": {
+            "start": 219,
+            "end": 235,
+            "text": "月最低工资调整为2,280元/月"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "modality",
+          "span": {
+            "start": 224,
+            "end": 227,
+            "text": "调整为"
+          }
+        },
+        {
+          "document": "city",
+          "version": 1,
+          "role": "amount",
+          "span": {
+            "start": 227,
+            "end": 235,
+            "text": "2,280元/月"
+          }
+        }
+      ],
+      "kind": "rate",
+      "basis": "monthly",
+      "cents": 228000
+    }
+  ],
+  "issues": [],
+  "fingerprint": "20c2b4d66e467ea8e1b8a8979e31f7ebff03c1e516d4baa08defcd1087400d4e",
+  "review": []
+}
